@@ -2,9 +2,10 @@
 
 쿠팡 상품 썸네일 이미지 호스팅 전용 공개 저장소입니다.
 
-- `thumbs/` 폴더에 쿠팡 등록용 대표 이미지(800×800 JPEG)만 둡니다.
+- `thumbs/` 폴더에 쿠팡 등록용 대표 이미지(1000×1000 JPEG)를 둡니다.
+- `details/` 폴더에 상품 상세페이지 이미지(860px 폭 JPEG)를 둡니다 — 고객에게 보이는 상세 내용만 올립니다.
 - 파일명은 `register_coupang.py` 규칙을 따릅니다: `{goodsno}_thumb.jpg`
-- 공개 URL: `https://raw.githubusercontent.com/Yor-V-bailey/Yieum-thumbs/main/thumbs/{파일명}`
+- 공개 URL: `https://yor-v-bailey.github.io/Yieum-thumbs/thumbs/{파일명}` · 상세는 `.../details/{파일명}`
 
 ## 주의 — 민감 정보 금지
 
