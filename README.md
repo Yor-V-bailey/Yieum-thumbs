@@ -5,6 +5,7 @@
 - `thumbs/` 폴더에 쿠팡 등록용 대표 이미지(1000×1000 JPEG)를 둡니다.
 - `details/` 폴더에 상품 상세페이지 이미지(860px 폭 JPEG)를 둡니다 — 고객에게 보이는 상세 내용만 올립니다.
 - 파일명은 `register_coupang.py` 규칙을 따릅니다: `{goodsno}_thumb.jpg`
+- `banners/` 폴더에 상세페이지 최상단 브랜드 배너 이미지(860×220)를 둡니다.
 - 공개 URL: `https://yor-v-bailey.github.io/Yieum-thumbs/thumbs/{파일명}` · 상세는 `.../details/{파일명}`
 
 ## 주의 — 민감 정보 금지
